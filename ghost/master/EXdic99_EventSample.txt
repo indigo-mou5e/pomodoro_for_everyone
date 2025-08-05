@@ -1,0 +1,32 @@
+﻿
+＃　-----------------------------------------------------
+＃　
+＃　shiori互換dll『里々（さとり）』用辞書
+＃　
+＃　みんなのポモドーロ対応サンプル辞書。
+＃　里々で書かれたゴーストの場合、この辞書を書き換えてゴーストに追加することで当ゴーストに対応できます。
+＃　
+＃　-----------------------------------------------------
+
+＃独自Shiori Event　-------------------------------------------------------
+
+＊OnPomodoroStart
+
+
+＊OnPomodoroWorkStart
+
+
+＊OnPomodoroBreakStart
+
+
+＊OnPomodoroEnd
+
+
+＊OnPomodoroWorkSkip
+
+
+＊OnPomodoroBreakSkip
+
+
+＊OnPomodoroQuit
+

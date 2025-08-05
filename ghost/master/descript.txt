@@ -1,0 +1,14 @@
+charset,UTF-8
+
+craftman,suminezu
+craftmanw,墨鼠
+craftmanurl,https://prayfortiny.net/
+
+name,みんなのポモドーロ
+type,ghost
+
+sakura.name,ポモドーロ
+kero.name,
+
+icon,reina.ico
+shiori,satori.dll
